@@ -288,7 +288,7 @@ function displayMealDetails(meal) {
 // * page of search inputs
 
 function showSearchInputs() {
-  $("#search-container").html(`<div class="row p-md-5 g-3">
+  $("#search-container").html(`<div class="row p-3 p-md-5 g-3">
                                     <div class="col-md-6">
                                         <input id="search-by-name" class="form-control bg-transparent text-white" type="text" placeholder="Search By Name">
                                     </div>
